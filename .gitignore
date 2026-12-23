@@ -1,0 +1,57 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.python-version
+
+# Flet / packaging
+.flet/
+build/
+*.spec
+*.apk
+*.aab
+*.exe
+*.msi
+
+# Local study data and backups
+*.csv
+*.csv.lock
+Backups/
+settings.json
+
+# Secrets and signing
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+key.properties
+local.properties
+
+# Logs and OS
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Downloaded Android / Flutter toolchains if placed in the repo
+.tools/
+flutter/
+Android/
+java/
+gradle/
+.gradle/

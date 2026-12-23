@@ -1,0 +1,24 @@
+[project]
+name = "focuscatch"
+version = "0.5.0"
+description = "A local study journal and focus timer"
+requires-python = ">=3.11"
+dependencies = ["flet==1.1.4", "flet-audio==1.1.4", "jdatetime==6.1.1"]
+
+[dependency-groups]
+dev = ["flet[all]==1.1.4", "pyinstaller==6.22.3; sys_platform == 'win32'"]
+
+[tool.flet]
+org = "app.focuscatch"
+product = "FocusCatch"
+artifact = "FocusCatch"
+bundle_id = "app.focuscatch.mobile"
+build_number = 5
+
+[tool.flet.android.permission]
+"android.permission.READ_EXTERNAL_STORAGE" = false
+"android.permission.WRITE_EXTERNAL_STORAGE" = false
+"android.permission.MANAGE_EXTERNAL_STORAGE" = false
+
+[tool.flet.app]
+path = "src"
